@@ -1,0 +1,4 @@
+openai==1.78.1
+streamlit==1.41.0
+python-dotenv==1.0.1
+reportlab==4.0.4
